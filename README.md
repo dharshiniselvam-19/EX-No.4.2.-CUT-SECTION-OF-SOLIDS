@@ -1,5 +1,4 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +10,57 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Autodesk Fusion 360 and create a new design.
+<img width="1028" height="685" alt="Screenshot 2026-11-26 065801" src="https://github.com/user-attachments/assets/1aaa59d1-e9ff-4081-85c6-afe18bdfa1cd" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+2. Select the XZ plane and click on Create Sketch.
+<img width="603" height="566" alt="Screenshot 2026-10-14 154250" src="https://github.com/user-attachments/assets/23c7599d-e652-4a92-9b9d-ba412ed4ffcc" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Draw a vertical construction line at the centre to represent the axis of rotation.
+4. Use the Circle tool to draw the circular base profile of the wine glass.
+<img width="996" height="573" alt="Screenshot 2026-10-14 152422" src="https://github.com/user-attachments/assets/c1ea681f-5343-4ec2-92b3-f845ed4bb192" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+5. Apply suitable dimensions to the base using the Sketch Dimension tool.
+<img width="822" height="747" alt="Screenshot 2026-10-14 160646" src="https://github.com/user-attachments/assets/c6a1da67-f91a-40f4-b222-e3c258abb889" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+6. Use the Line tool to draw the vertical stem profile above the base.
+7. Draw two parallel lines to represent the thickness of the stem.
+8. Connect the stem profile with the base profile to form a continuous sketch.
+9. Use the Line tool to draw the lower portion of the glass bowl.
+10. Use the Arc tool to create the curved outer shape of the bowl.
+<img width="843" height="671" alt="Screenshot 2026-10-14 152351" src="https://github.com/user-attachments/assets/4c304228-23e5-40ae-8688-074e3c5faf55" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+11. Extend the curved profile upward to form the wider upper portion of the glass.
+12. Draw the top rim of the glass using the Line tool.
+13. Use another Arc tool to create the inner curved profile of the bowl.
+14. Connect the inner profile to the outer profile at the top to create the hollow glass shape.
+15. Ensure that the complete cross-sectional profile is properly closed.
+<img width="822" height="747" alt="Screenshot 2026-10-14 160646" src="https://github.com/user-attachments/assets/c79f78e3-555f-410b-b254-10b1c2a67580" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+16. Apply suitable dimensions and constraints to maintain the required proportions.
+17. Click on Finish Sketch to complete the profile.
+18. Select the Create → Revolve command from the toolbar.
+19. Select the closed cross-sectional profile of the wine glass.
+20. Select the vertical construction line as the axis of rotation.
+21. Set the revolution angle to 360 degrees.
+22. Select the New Body or Join operation as appropriate and click OK.
+23. Check the circular base, thin stem and curved bowl to ensure that the complete shape is formed correctly.
+24. If necessary, use the Shell tool to adjust the wall thickness of the glass bowl.
+25. Apply the Fillet tool to smooth the junction between the base, stem and bowl.
+<img width="646" height="596" alt="Screenshot 2026-11-11 191353" src="https://github.com/user-attachments/assets/1d78ee3c-fb0b-41c6-82b7-927a211044a6" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+26. Use the Chamfer tool to finish the top rim if required.
+<img width="652" height="622" alt="Screenshot 2026-11-11 191328" src="https://github.com/user-attachments/assets/876db2d5-8108-4aa5-ad8b-1eb16554fbba" />
 
-7.Use extrude option to convert 3D model from sketch
+27. Inspect the completed wine glass using Top, Front, Side and Isometric views.
+28. Finally, save the completed design using File → Save and provide a suitable name.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+## SKETCH:
+<img width="1016" height="733" alt="Screenshot 2026-11-16 212955" src="https://github.com/user-attachments/assets/fdf6bd37-0091-4ca3-abca-8e5fdef67488" />
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
-
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+ <img width="828" height="763" alt="Screenshot 2026-11-16 212934" src="https://github.com/user-attachments/assets/51fe5d32-9333-4a88-b7f3-76de51202042" />
 
 
 ## RESULT:
